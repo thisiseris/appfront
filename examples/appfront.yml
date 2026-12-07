@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: thisiseris/appfront@v1
+      - uses: thisiseris/appfront@main
         with:
           config: appfront.config.json
           out: dist
