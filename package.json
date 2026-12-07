@@ -1,0 +1,41 @@
+{
+  "name": "appfront",
+  "version": "0.1.0",
+  "description": "Turn your App Store listing into a complete, self-updating app website: landing page in every language, press kit, privacy & support pages, SEO and Universal Links.",
+  "type": "module",
+  "bin": {
+    "appfront": "bin/appfront.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node scripts/demo.js --local"
+  },
+  "keywords": [
+    "ios",
+    "app-store",
+    "landing-page",
+    "static-site-generator",
+    "aso",
+    "press-kit",
+    "github-pages",
+    "github-action",
+    "indie-dev",
+    "app-marketing"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thisiseris/appfront.git"
+  },
+  "homepage": "https://github.com/thisiseris/appfront#readme"
+}

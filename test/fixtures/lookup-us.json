@@ -1,0 +1,52 @@
+{
+ "resultCount": 1,
+ "results": [
+  {
+   "kind": "software",
+   "trackId": 6470000001,
+   "trackName": "Driftnote",
+   "bundleId": "dev.growlio.driftnote",
+   "sellerName": "Growlio",
+   "artistName": "Growlio",
+   "sellerUrl": "https://growlio.dev",
+   "trackViewUrl": "https://apps.apple.com/us/app/driftnote/id6470000001?uo=4",
+   "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple/v4/aa/bb/cc/fixture/icon.png/100x100bb.png",
+   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple/v4/aa/bb/cc/fixture/icon.png/512x512bb.png",
+   "screenshotUrls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple/v4/aa/bb/cc/fixture/us-iphone-1.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple/v4/aa/bb/cc/fixture/us-iphone-2.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple/v4/aa/bb/cc/fixture/us-iphone-3.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple/v4/aa/bb/cc/fixture/us-iphone-4.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple/v4/aa/bb/cc/fixture/us-iphone-5.jpg/392x696bb.jpg"
+   ],
+   "ipadScreenshotUrls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple/v4/aa/bb/cc/fixture/ipad-1.jpg/552x414bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple/v4/aa/bb/cc/fixture/ipad-2.jpg/552x414bb.jpg"
+   ],
+   "description": "Driftnote is the fastest way to capture a thought before it drifts away.\n\nOpen the app, type a line, done. Driftnote turns those quick notes into a calm daily journal you'll actually keep.\n\nFEATURES\n• One-tap capture from the Lock Screen and widgets\n• Mood tracking with a beautiful yearly map\n• Daily prompts when you don't know what to write\n• Full-text search across every entry\n• Face ID lock and on-device encryption\n\nPRIVATE BY DESIGN\nYour entries live on your device and in your own iCloud. No accounts, no ads, no tracking.\n\nDriftnote Plus unlocks themes, unlimited photo attachments and PDF export. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period.",
+   "releaseNotes": "• New yearly mood map\n• Widgets now support StandBy\n• Faster search on large journals",
+   "version": "2.4.0",
+   "currentVersionReleaseDate": "2026-11-28T08:00:00Z",
+   "releaseDate": "2024-03-14T07:00:00Z",
+   "averageUserRating": 4.78,
+   "userRatingCount": 1284,
+   "price": 0.0,
+   "formattedPrice": "Free",
+   "currency": "USD",
+   "primaryGenreName": "Lifestyle",
+   "minimumOsVersion": "17.0",
+   "fileSizeBytes": "48211968",
+   "languageCodesISO2A": [
+    "EN",
+    "DE",
+    "FR",
+    "ES",
+    "IT",
+    "SQ",
+    "NL"
+   ],
+   "trackContentRating": "4+",
+   "contentAdvisoryRating": "4+"
+  }
+ ]
+}

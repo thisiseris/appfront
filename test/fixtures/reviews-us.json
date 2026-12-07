@@ -1,0 +1,179 @@
+{
+ "feed": {
+  "author": {
+   "name": {
+    "label": "iTunes Store"
+   }
+  },
+  "entry": [
+   {
+    "author": {
+     "name": {
+      "label": "mila.k"
+     }
+    },
+    "updated": {
+     "label": "2026-11-30T10:00:00-07:00"
+    },
+    "im:rating": {
+     "label": "5"
+    },
+    "im:version": {
+     "label": "2.4.0"
+    },
+    "id": {
+     "label": "1000"
+    },
+    "title": {
+     "label": "Finally a journal I stick with"
+    },
+    "content": {
+     "label": "I tried five journaling apps and quit all of them. Driftnote is the first one where writing takes ten seconds, so I actually do it every day.",
+     "attributes": {
+      "type": "text"
+     }
+    }
+   },
+   {
+    "author": {
+     "name": {
+      "label": "ben_on_the_go"
+     }
+    },
+    "updated": {
+     "label": "2026-11-30T10:00:00-07:00"
+    },
+    "im:rating": {
+     "label": "5"
+    },
+    "im:version": {
+     "label": "2.4.0"
+    },
+    "id": {
+     "label": "1001"
+    },
+    "title": {
+     "label": "The mood map is gorgeous"
+    },
+    "content": {
+     "label": "Seeing a whole year of moods in one picture made me realise how much better my autumns have become. Lovely, thoughtful app.",
+     "attributes": {
+      "type": "text"
+     }
+    }
+   },
+   {
+    "author": {
+     "name": {
+      "label": "anon123"
+     }
+    },
+    "updated": {
+     "label": "2026-11-30T10:00:00-07:00"
+    },
+    "im:rating": {
+     "label": "2"
+    },
+    "im:version": {
+     "label": "2.4.0"
+    },
+    "id": {
+     "label": "1002"
+    },
+    "title": {
+     "label": "Crashes"
+    },
+    "content": {
+     "label": "Crashes when I add a photo on my old phone, please fix.",
+     "attributes": {
+      "type": "text"
+     }
+    }
+   },
+   {
+    "author": {
+     "name": {
+      "label": "Jas"
+     }
+    },
+    "updated": {
+     "label": "2026-11-30T10:00:00-07:00"
+    },
+    "im:rating": {
+     "label": "5"
+    },
+    "im:version": {
+     "label": "2.4.0"
+    },
+    "id": {
+     "label": "1003"
+    },
+    "title": {
+     "label": "ok"
+    },
+    "content": {
+     "label": "good",
+     "attributes": {
+      "type": "text"
+     }
+    }
+   },
+   {
+    "author": {
+     "name": {
+      "label": "riverstone"
+     }
+    },
+    "updated": {
+     "label": "2026-11-30T10:00:00-07:00"
+    },
+    "im:rating": {
+     "label": "4"
+    },
+    "im:version": {
+     "label": "2.4.0"
+    },
+    "id": {
+     "label": "1004"
+    },
+    "title": {
+     "label": "Great, wish it had Mac"
+    },
+    "content": {
+     "label": "Love the widgets and search is instant. Would give five stars with a Mac version so I can write at my desk too.",
+     "attributes": {
+      "type": "text"
+     }
+    }
+   },
+   {
+    "author": {
+     "name": {
+      "label": "mila.k"
+     }
+    },
+    "updated": {
+     "label": "2026-11-30T10:00:00-07:00"
+    },
+    "im:rating": {
+     "label": "5"
+    },
+    "im:version": {
+     "label": "2.4.0"
+    },
+    "id": {
+     "label": "1005"
+    },
+    "title": {
+     "label": "Finally a journal I stick with"
+    },
+    "content": {
+     "label": "I tried five journaling apps and quit all of them. Driftnote is the first one where writing takes ten seconds, so I actually do it every day.",
+     "attributes": {
+      "type": "text"
+     }
+    }
+   }
+  ]
+ }
+}

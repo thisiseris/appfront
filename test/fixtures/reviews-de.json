@@ -1,0 +1,67 @@
+{
+ "feed": {
+  "author": {
+   "name": {
+    "label": "iTunes Store"
+   }
+  },
+  "entry": [
+   {
+    "author": {
+     "name": {
+      "label": "Lena_M"
+     }
+    },
+    "updated": {
+     "label": "2026-11-30T10:00:00-07:00"
+    },
+    "im:rating": {
+     "label": "5"
+    },
+    "im:version": {
+     "label": "2.4.0"
+    },
+    "id": {
+     "label": "1000"
+    },
+    "title": {
+     "label": "Endlich ein Tagebuch, das ich nutze"
+    },
+    "content": {
+     "label": "Schnell, schön und ohne Konto. Ich schreibe jetzt jeden Abend zwei Sätze und es tut richtig gut.",
+     "attributes": {
+      "type": "text"
+     }
+    }
+   },
+   {
+    "author": {
+     "name": {
+      "label": "Kai"
+     }
+    },
+    "updated": {
+     "label": "2026-11-30T10:00:00-07:00"
+    },
+    "im:rating": {
+     "label": "3"
+    },
+    "im:version": {
+     "label": "2.4.0"
+    },
+    "id": {
+     "label": "1001"
+    },
+    "title": {
+     "label": "Ganz okay"
+    },
+    "content": {
+     "label": "Ganz okay, aber die Themes sollten kostenlos sein, finde ich jedenfalls.",
+     "attributes": {
+      "type": "text"
+     }
+    }
+   }
+  ]
+ }
+}

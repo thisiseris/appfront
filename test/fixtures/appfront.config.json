@@ -1,0 +1,53 @@
+{
+  "appId": "https://apps.apple.com/us/app/driftnote/id6470000001",
+  "countries": [
+    "us",
+    "de"
+  ],
+  "siteUrl": "https://driftnote.example.com",
+  "customDomain": "driftnote.example.com",
+  "accentColor": "#ff9500",
+  "tagline": {
+    "us": "Capture a thought in seconds. Keep a journal for years.",
+    "de": "Gedanken in Sekunden notieren. Tagebuch f\u00fcr Jahre f\u00fchren."
+  },
+  "contactEmail": "hello@driftnote.example.com",
+  "privacy": {
+    "company": "Growlio",
+    "address": "Vechta, Germany",
+    "effectiveDate": "2026-12-01",
+    "icloud": true,
+    "thirdParties": [
+      {
+        "name": "TelemetryDeck",
+        "url": "https://telemetrydeck.com/privacy",
+        "purpose": "anonymous, privacy-friendly usage statistics"
+      }
+    ]
+  },
+  "support": {
+    "faq": [
+      {
+        "q": "Where are my entries stored?",
+        "a": "On your device and, if enabled, in your private iCloud account. We never see them."
+      },
+      {
+        "q": "How do I restore Driftnote Plus?",
+        "a": "Open **Settings \u2192 Driftnote Plus \u2192 Restore Purchases** while signed in with the same Apple ID."
+      }
+    ]
+  },
+  "universalLinks": {
+    "teamId": "ABCDE12345",
+    "paths": [
+      "/entry/*",
+      "/share/*"
+    ]
+  },
+  "links": [
+    {
+      "label": "Mastodon",
+      "url": "https://mastodon.social/@driftnote"
+    }
+  ]
+}

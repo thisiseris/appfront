@@ -1,0 +1,52 @@
+{
+ "resultCount": 1,
+ "results": [
+  {
+   "kind": "software",
+   "trackId": 6470000001,
+   "trackName": "Driftnote",
+   "bundleId": "dev.growlio.driftnote",
+   "sellerName": "Growlio",
+   "artistName": "Growlio",
+   "sellerUrl": "https://growlio.dev",
+   "trackViewUrl": "https://apps.apple.com/de/app/driftnote/id6470000001?uo=4",
+   "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple/v4/aa/bb/cc/fixture/icon.png/100x100bb.png",
+   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple/v4/aa/bb/cc/fixture/icon.png/512x512bb.png",
+   "screenshotUrls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple/v4/aa/bb/cc/fixture/de-iphone-1.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple/v4/aa/bb/cc/fixture/de-iphone-2.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple/v4/aa/bb/cc/fixture/de-iphone-3.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple/v4/aa/bb/cc/fixture/de-iphone-4.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple/v4/aa/bb/cc/fixture/de-iphone-5.jpg/392x696bb.jpg"
+   ],
+   "ipadScreenshotUrls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple/v4/aa/bb/cc/fixture/ipad-1.jpg/552x414bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple/v4/aa/bb/cc/fixture/ipad-2.jpg/552x414bb.jpg"
+   ],
+   "description": "Driftnote ist der schnellste Weg, einen Gedanken festzuhalten, bevor er verfliegt.\n\nApp öffnen, eine Zeile tippen, fertig. Driftnote macht aus kurzen Notizen ein ruhiges Tagebuch, das du wirklich führst.\n\nFUNKTIONEN\n• Notizen mit einem Tipp vom Sperrbildschirm und aus Widgets\n• Stimmungs-Tracking mit einer schönen Jahreskarte\n• Tägliche Impulse, wenn dir nichts einfällt\n• Volltextsuche über alle Einträge\n• Face-ID-Sperre und Verschlüsselung auf dem Gerät\n\nPRIVAT VON ANFANG AN\nDeine Einträge bleiben auf deinem Gerät und in deiner eigenen iCloud. Kein Konto, keine Werbung, kein Tracking.",
+   "releaseNotes": "• Neue Jahreskarte für Stimmungen\n• Widgets unterstützen jetzt StandBy\n• Schnellere Suche",
+   "version": "2.4.0",
+   "currentVersionReleaseDate": "2026-11-28T08:00:00Z",
+   "releaseDate": "2024-03-14T07:00:00Z",
+   "averageUserRating": 4.78,
+   "userRatingCount": 1284,
+   "price": 0.0,
+   "formattedPrice": "Gratis",
+   "currency": "EUR",
+   "primaryGenreName": "Lifestyle",
+   "minimumOsVersion": "17.0",
+   "fileSizeBytes": "48211968",
+   "languageCodesISO2A": [
+    "EN",
+    "DE",
+    "FR",
+    "ES",
+    "IT",
+    "SQ",
+    "NL"
+   ],
+   "trackContentRating": "4+",
+   "contentAdvisoryRating": "4+"
+  }
+ ]
+}

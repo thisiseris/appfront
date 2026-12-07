@@ -1,0 +1,35 @@
+name: 'appfront — App Store listing to website'
+description: 'Build a complete, self-updating website for your iOS app from its App Store listing.'
+author: 'thisiseris'
+branding:
+  icon: 'smartphone'
+  color: 'blue'
+
+inputs:
+  config:
+    description: 'Path to appfront.config.json'
+    required: false
+    default: 'appfront.config.json'
+  out:
+    description: 'Output directory for the generated site'
+    required: false
+    default: 'dist'
+
+outputs:
+  out:
+    description: 'Directory that contains the built site'
+    value: ${{ inputs.out }}
+
+runs:
+  using: 'composite'
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '22'
+    - name: Build site from the App Store listing
+      shell: bash
+      env:
+        APPFRONT_CONFIG: ${{ inputs.config }}
+        APPFRONT_OUT: ${{ inputs.out }}
+        APPFRONT_BIN: ${{ github.action_path }}/bin/appfront.js
+      run: node "$APPFRONT_BIN" build --config "$APPFRONT_CONFIG" --out "$APPFRONT_OUT"
